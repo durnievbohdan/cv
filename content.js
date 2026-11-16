@@ -60,7 +60,7 @@ window.CV_CONTENT = {
       title: "Технічний стек",
       groups: [
         { number: "01", title: "Cybersecurity", items: ["Bitdefender", "EDR / XDR", "Sandbox Analysis", "Patch Management", "Email & Mobile Security", "Full Disk Encryption"] },
-        { number: "02", title: "Microsoft Cloud", items: ["Microsoft 365", "Azure AD / Entra", "Intune", "Dynamics 365", "Power Automate"] },
+        { number: "02", title: "Microsoft Cloud", items: ["Microsoft 365", "Azure AD / Entra", "Intune", "Dynamics 365", "Power Automate", "Sentinel (KQL, Workbooks)", "MS Defender"] },
         { number: "03", title: "Infrastructure", items: ["Active Directory", "Asterisk", "TrueNAS", "Zabbix", "UniFi", "LAN / Wi-Fi", "Cisco / MikroTik"] },
         { number: "04", title: "Delivery", items: ["Pre-sale", "Solution Design", "Technical Support", "Demos & Webinars", "Knowledge Base", "Client Training"] }
       ]
