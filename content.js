@@ -7,10 +7,10 @@ window.CV_CONTENT = {
     metaTitle: "Богдан Дурнєв — IT & Cybersecurity Engineer",
     nav: { about: "Профіль", experience: "Досвід", expertise: "Експертиза", education: "Освіта", contact: "Контакти" },
     hero: {
-      eyebrow: "IT INFRASTRUCTURE · CYBERSECURITY · SUPPORT",
+      eyebrow: "CYBERSECURITY · CLOUD SECURITY · IT INFRASTRUCTURE",
       name: "Богдан Дурнєв",
-      role: "Pre-Sale & Support Engineer",
-      intro: "Поєдную інженерну точність, технічну підтримку та комунікацію з клієнтами. Проєктую рішення, проводжу пілоти й допомагаю командам безпечно працювати з сучасною IT-інфраструктурою.",
+      role: "IT & Cybersecurity Engineer",
+      intro: "Адмініструю корпоративний кіберзахист, працюю з хмарними технологіями Microsoft та впроваджую рішення інформаційної безпеки. Поєдную досвід системного адміністрування з практикою технічної підтримки та проведення PoC.",
       primaryCta: "Обговорити співпрацю",
       secondaryCta: "Переглянути досвід",
       downloadCta: "Завантажити резюме",
@@ -19,8 +19,8 @@ window.CV_CONTENT = {
     },
     profile: {
       kicker: "01 / ПРОФІЛЬ",
-      title: "Інженер на перетині інфраструктури, безпеки та людей",
-      body: "Досвід від hands-on адміністрування корпоративної інфраструктури до pre-sale, впровадження й підтримки рішень Bitdefender та Microsoft. Сильна сторона — перетворювати складні технічні вимоги на зрозумілі та дієві рішення.",
+      title: "Кібербезпека та адміністрування IT-інфраструктури",
+      body: "Понад 7 років досвіду в IT, зокрема понад 4 роки у сфері кібербезпеки. Основні напрями: захист кінцевих пристроїв, управління ідентифікацією та доступом, моніторинг подій безпеки й хмарна безпека.",
       principles: ["Системне мислення", "Відповідальність за результат", "Зрозуміла технічна комунікація"]
     },
     experience: {
@@ -31,13 +31,17 @@ window.CV_CONTENT = {
           period: "09.2022 — дотепер",
           role: "Pre-Sale & Support Engineer",
           company: "Softico · Київ",
-          summary: "Консалтинг, демонстрації, пілоти та технічна підтримка рішень з кібербезпеки й Microsoft cloud.",
+          summary: "Адміністрування корпоративного кіберзахисту, впровадження рішень безпеки та технічна підтримка.",
           points: [
-            "Адміністрування Microsoft 365, Dynamics 365, Azure AD / Intune, Power Automate та Entra.",
-            "Впровадження рішень Bitdefender: EDR, XDR, sandbox, patch management, full disk encryption, email і mobile security.",
-            "Аналіз технічних завдань, підбір ПЗ, персональні демо, вебінари та мітапи.",
-            "Пілоти у локальних і хмарних середовищах, навчання користувачів та ескалація кейсів до вендора.",
-            "Впровадження рішень КСЗІ та ведення бази знань технічної підтримки."
+            "Адміністрування корпоративної консолі Bitdefender GravityZone: управління захистом кінцевих пристроїв, політиками безпеки, автоматизація процесів, моніторинг та аналіз інцидентів. Супровід On-Premises та Cloud-середовищ.",
+            "Адміністрування Microsoft 365, Exchange, Dynamics 365 та Intune. Управління ідентифікацією та доступом (IAM) у Microsoft Azure та Entra ID; розуміння принципів RBAC, PIM та Conditional Access.",
+            "Практичний досвід роботи з Microsoft Sentinel: підключення джерел даних, Log Analytics, KQL-запити, створення Workbooks, візуалізація подій безпеки та моніторинг обсягів надходження даних.",
+            "Досвід роботи з корпоративними рішеннями кіберзахисту та розуміння принципів EPP, EDR, XDR, CNAPP, CSPM, SIEM та EASM.",
+            "Організація та проведення Proof of Concept (PoC), тестування і впровадження рішень кібербезпеки в IT-інфраструктуру.",
+            "Технічна підтримка L1/L2: діагностика, усунення проблем, аналіз логів та ескалація складних кейсів до L3 й інженерних команд вендорів.",
+            "Технічна взаємодія з вендорами, тестування нових продуктів, функціональних можливостей та оновлень.",
+            "Розробка та актуалізація технічної документації, інструкцій, бази знань і процедур експлуатації рішень. Проведення технічних вебінарів, воркшопів і навчальних сесій.",
+            "Профільні технічні сертифікації Wiz та Bitdefender."
           ]
         },
         {
@@ -46,23 +50,24 @@ window.CV_CONTENT = {
           company: "AutoEnterprise UA · Харків",
           summary: "Повний цикл підтримки корпоративної інфраструктури, користувачів, мереж і систем безпеки.",
           points: [
-            "Адміністрування AD, PDM SOLIDWORKS, Asterisk, 1C, MeDoc, Bitrix24, UniFi, TrueNAS і Zabbix.",
-            "Підтримка 200+ користувачів, 150+ комп'ютерів і 30+ МФУ.",
-            "Розвиток LAN / Wi-Fi, адміністрування Cisco, MikroTik, D-Link та Dahua.",
-            "Проєктування інфраструктури нових офісів, відеоспостереження та систем контролю доступу.",
-            "Закупівлі, інвентаризація, документація, корпоративна пошта Gmail і телефонія Binotel."
+            "Адміністрування серверів і сервісів: Active Directory, PDM SOLIDWORKS, Asterisk, 1C 7/8, M.E.Doc, Bitrix24, UniFi Controller, TrueNAS, Zabbix.",
+            "Підтримка 200+ користувачів, 150+ комп’ютерів і 30+ МФУ; віддалена підтримка, налаштування ПЗ та діагностика техніки.",
+            "Розвиток LAN / Wi-Fi, адміністрування Cisco, MikroTik, D-Link та Dahua; проєктування IT-інфраструктури нових офісів.",
+            "Впровадження та супровід відеоспостереження і СКУД Dahua, управління правами доступу до приміщень.",
+            "Адміністрування корпоративної пошти Gmail, підтримка GSM-шлюзів і телефонії Binotel.",
+            "Закупівля та інвентаризація обладнання, ведення документації, координація впровадження IT-нововведень."
           ]
         }
       ]
     },
     expertise: {
       kicker: "03 / ЕКСПЕРТИЗА",
-      title: "Технічний стек",
+      title: "Технічні компетенції та інструменти",
       groups: [
-        { number: "01", title: "Cybersecurity", items: ["Bitdefender", "EDR / XDR", "Sandbox Analysis", "Patch Management", "Email & Mobile Security", "Full Disk Encryption"] },
-        { number: "02", title: "Microsoft Cloud", items: ["Microsoft 365", "Azure AD / Entra", "Intune", "Dynamics 365", "Power Automate", "Sentinel (KQL, Workbooks)", "MS Defender"] },
-        { number: "03", title: "Infrastructure", items: ["Active Directory", "Asterisk", "TrueNAS", "Zabbix", "UniFi", "LAN / Wi-Fi", "Cisco / MikroTik"] },
-        { number: "04", title: "Delivery", items: ["Pre-sale", "Solution Design", "Technical Support", "Demos & Webinars", "Knowledge Base", "Client Training"] }
+        { number: "01", title: "Cybersecurity", items: ["Bitdefender GravityZone", "Wiz", "EPP / EDR / XDR", "CNAPP / CSPM", "SIEM", "EASM"] },
+        { number: "02", title: "Microsoft Cloud & IAM", items: ["Microsoft Azure", "Microsoft 365 / Exchange", "Dynamics 365", "Microsoft Entra ID (Azure AD)", "Microsoft Intune", "IAM / RBAC / PIM", "Conditional Access", "Microsoft Sentinel", "Log Analytics / KQL", "Workbooks"] },
+        { number: "03", title: "IT Infrastructure", items: ["Active Directory", "Asterisk", "TrueNAS", "Zabbix", "UniFi", "LAN / Wi-Fi", "Cisco / MikroTik / D-Link", "Dahua CCTV / ACS"] },
+        { number: "04", title: "Implementation & Support", items: ["Proof of Concept (PoC)", "On-Premises / Cloud", "L1 / L2 Support", "L3 Escalation", "Log Analysis", "Technical Documentation", "Technical Training"] }
       ]
     },
     education: {
@@ -80,8 +85,8 @@ window.CV_CONTENT = {
     },
     contact: {
       kicker: "05 / КОНТАКТИ",
-      title: "Маєте технічний виклик? Поговорімо.",
-      body: "Відкритий до ролей і проєктів у напрямках IT-інфраструктури, кібербезпеки, pre-sale та технічної підтримки.",
+      title: "Відкритий до професійних можливостей",
+      body: "Відкритий до інженерних ролей у сферах Cybersecurity, Security Administration, Cloud Security та IT-інфраструктури.",
       emailLabel: "Написати email",
       linkedinLabel: "LinkedIn профіль",
       phoneLabel: "Зателефонувати",
@@ -94,10 +99,10 @@ window.CV_CONTENT = {
     metaTitle: "Bohdan Durniev — IT & Cybersecurity Engineer",
     nav: { about: "Profile", experience: "Experience", expertise: "Expertise", education: "Education", contact: "Contact" },
     hero: {
-      eyebrow: "IT INFRASTRUCTURE · CYBERSECURITY · SUPPORT",
+      eyebrow: "CYBERSECURITY · CLOUD SECURITY · IT INFRASTRUCTURE",
       name: "Bohdan Durniev",
-      role: "Pre-Sale & Support Engineer",
-      intro: "I combine engineering precision, technical support and client communication. I design solutions, run pilots and help teams operate modern IT infrastructure securely.",
+      role: "IT & Cybersecurity Engineer",
+      intro: "I administer corporate cybersecurity systems, work with Microsoft cloud technologies and implement security solutions. My background combines systems administration, technical support and hands-on proof-of-concept projects.",
       primaryCta: "Start a conversation",
       secondaryCta: "View experience",
       downloadCta: "Download CV",
@@ -106,8 +111,8 @@ window.CV_CONTENT = {
     },
     profile: {
       kicker: "01 / PROFILE",
-      title: "Engineering at the intersection of infrastructure, security and people",
-      body: "Experience spanning hands-on corporate infrastructure administration, pre-sales, implementation and support for Bitdefender and Microsoft solutions. My strength is turning complex technical requirements into clear, actionable systems.",
+      title: "Cybersecurity and IT infrastructure administration",
+      body: "Over 7 years of IT experience, including more than 4 years in cybersecurity. Key areas include endpoint security, identity and access management, security event monitoring and cloud security.",
       principles: ["Systems thinking", "Ownership of outcomes", "Clear technical communication"]
     },
     experience: {
@@ -118,13 +123,17 @@ window.CV_CONTENT = {
           period: "09.2022 — Present",
           role: "Pre-Sale & Support Engineer",
           company: "Softico · Kyiv",
-          summary: "Consulting, demos, pilots and technical support for cybersecurity and Microsoft cloud solutions.",
+          summary: "Corporate cybersecurity administration, security solution implementation and technical support.",
           points: [
-            "Administration of Microsoft 365, Dynamics 365, Azure AD / Intune, Power Automate and Entra.",
-            "Implementation of Bitdefender solutions: EDR, XDR, sandbox, patch management, full disk encryption, email and mobile security.",
-            "Technical requirements analysis, software selection, tailored demos, webinars and meetups.",
-            "Pilots across on-premise and cloud environments, user training and vendor escalation.",
-            "Implementation of information security systems and technical support knowledge-base ownership."
+            "Administration of the corporate Bitdefender GravityZone console: endpoint protection management, security policies, process automation, incident monitoring and analysis. Support for on-premises and cloud environments.",
+            "Administration of Microsoft 365, Exchange, Dynamics 365 and Intune. Identity and access management (IAM) in Microsoft Azure and Entra ID; understanding of RBAC, PIM and Conditional Access principles.",
+            "Hands-on experience with Microsoft Sentinel: connecting data sources, Log Analytics, KQL queries, creating Workbooks, visualizing security events and monitoring data ingestion volumes.",
+            "Experience with enterprise cybersecurity solutions and an understanding of EPP, EDR, XDR, CNAPP, CSPM, SIEM and EASM principles.",
+            "Planning and conducting proof-of-concept (PoC) projects, testing and implementing cybersecurity solutions in IT infrastructure.",
+            "L1/L2 technical support: troubleshooting, log analysis and escalation of complex cases to L3 and vendor engineering teams.",
+            "Technical collaboration with security vendors, testing new products, features and updates.",
+            "Creating and maintaining technical documentation, guides, knowledge bases and operational procedures. Delivering technical webinars, workshops and training sessions.",
+            "Technical certifications from Wiz and Bitdefender."
           ]
         },
         {
@@ -133,23 +142,24 @@ window.CV_CONTENT = {
           company: "AutoEnterprise UA · Kharkiv",
           summary: "End-to-end support for corporate infrastructure, users, networks and physical security systems.",
           points: [
-            "Administration of AD, PDM SOLIDWORKS, Asterisk, 1C, MeDoc, Bitrix24, UniFi, TrueNAS and Zabbix.",
-            "Support for 200+ users, 150+ computers and 30+ multifunction printers.",
-            "LAN / Wi-Fi development and administration of Cisco, MikroTik, D-Link and Dahua hardware.",
-            "Infrastructure design for new offices, CCTV and access-control systems.",
-            "Procurement, inventory, documentation, Gmail administration and Binotel telephony."
+            "Administration of servers and services: Active Directory, PDM SOLIDWORKS, Asterisk, 1C 7/8, M.E.Doc, Bitrix24, UniFi Controller, TrueNAS and Zabbix.",
+            "Support for 200+ users, 150+ computers and 30+ multifunction printers; remote support, software configuration and hardware troubleshooting.",
+            "LAN / Wi-Fi development, administration of Cisco, MikroTik, D-Link and Dahua hardware, and IT infrastructure design for new offices.",
+            "Deployment and support of Dahua CCTV and physical access control systems, including access rights management.",
+            "Corporate Gmail administration, GSM gateway and Binotel telephony support.",
+            "Equipment procurement and inventory, documentation and coordination of IT improvements."
           ]
         }
       ]
     },
     expertise: {
       kicker: "03 / EXPERTISE",
-      title: "Technical stack",
+      title: "Technical skills & tools",
       groups: [
-        { number: "01", title: "Cybersecurity", items: ["Bitdefender", "EDR / XDR", "Sandbox Analysis", "Patch Management", "Email & Mobile Security", "Full Disk Encryption"] },
-        { number: "02", title: "Microsoft Cloud", items: ["Microsoft 365", "Azure AD / Entra", "Intune", "Dynamics 365", "Power Automate"] },
-        { number: "03", title: "Infrastructure", items: ["Active Directory", "Asterisk", "TrueNAS", "Zabbix", "UniFi", "LAN / Wi-Fi", "Cisco / MikroTik"] },
-        { number: "04", title: "Delivery", items: ["Pre-sale", "Solution Design", "Technical Support", "Demos & Webinars", "Knowledge Base", "Client Training"] }
+        { number: "01", title: "Cybersecurity", items: ["Bitdefender GravityZone", "Wiz", "EPP / EDR / XDR", "CNAPP / CSPM", "SIEM", "EASM"] },
+        { number: "02", title: "Microsoft Cloud & IAM", items: ["Microsoft Azure", "Microsoft 365 / Exchange", "Dynamics 365", "Microsoft Entra ID (Azure AD)", "Microsoft Intune", "IAM / RBAC / PIM", "Conditional Access", "Microsoft Sentinel", "Log Analytics / KQL", "Workbooks"] },
+        { number: "03", title: "IT Infrastructure", items: ["Active Directory", "Asterisk", "TrueNAS", "Zabbix", "UniFi", "LAN / Wi-Fi", "Cisco / MikroTik / D-Link", "Dahua CCTV / ACS"] },
+        { number: "04", title: "Implementation & Support", items: ["Proof of Concept (PoC)", "On-Premises / Cloud", "L1 / L2 Support", "L3 Escalation", "Log Analysis", "Technical Documentation", "Technical Training"] }
       ]
     },
     education: {
@@ -167,8 +177,8 @@ window.CV_CONTENT = {
     },
     contact: {
       kicker: "05 / CONTACT",
-      title: "Have a technical challenge? Let's talk.",
-      body: "Open to roles and projects across IT infrastructure, cybersecurity, pre-sales and technical support.",
+      title: "Open to professional opportunities",
+      body: "Open to engineering roles in cybersecurity, security administration, cloud security and IT infrastructure.",
       emailLabel: "Send an email",
       linkedinLabel: "LinkedIn profile",
       phoneLabel: "Call me",
